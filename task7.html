@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Task 7: Student Form (HTML Only)</title>
+</head>
+<body>
+    <h1 align="center">Student Registration Form</h1>
+    <form action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Account Security</legend>
+            <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" placeholder="example@college.edu" required>
+            </p>
+            <p>
+                <label for="pwd">Password:</label><br>
+                <input type="password" id="pwd" name="pwd" minlength="8" placeholder="At least 8 characters" required>
+            </p>
+        </fieldset><br>
+        <fieldset>
+            <legend>Personal Details</legend>
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" pattern="[A-Za-z ]{3,}" title="Three or more letters only" placeholder="Enter Name" required>
+            </p>          
+            <p>
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </p>
+            <p>
+                <label for="course">Interested Course:</label><br>
+                <select id="course" name="course">
+                    <option value="">--Please choose an option--</option>
+                    <option value="cs">CSIT</option>
+                    <option value="it">BCA</option>
+                    <option value="eng">Engineering</option>
+                </select>
+            </p>
+            <p>
+                <label for="photo">Upload ID Photo:</label><br>
+                <input type="file" id="photo" name="photo" accept="image/*">
+            </p>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Other Information</legend>
+            <p>
+                <label>Preferences:</label><br>
+                <input type="checkbox" id="hostel" name="pref" value="hostel">
+                <label for="hostel">Hostel Required</label><br>
+                <input type="checkbox" id="bus" name="pref" value="bus">
+                <label for="bus">Bus Service</label>
+            </p>
+            <p>
+                <label for="bio">Short Bio:</label><br>
+                <textarea id="bio" name="bio" rows="6" cols="40" maxlength="200" placeholder="Tell us about yourself..."></textarea>
+            </p>
+        </fieldset>
+        <br>
+        <div align="center">
+            <input type="submit" value="Submit Application">
+            &nbsp;&nbsp;
+            <input type="reset" value="Clear Form">
+        </div>
+    </form>
+</body>
+</html>

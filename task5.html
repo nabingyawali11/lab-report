@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Task 5: Timetable</title>
+    <style>
+        table {
+            border-collapse: collapse; 
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 12px; /* Cell padding */
+            text-align: center;
+        }
+        caption {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        } 
+    </style></head>
+<body>
+    <table border="5">
+        <caption>Weekly Class Schedule</caption>
+        <thead>
+            <tr>
+                <th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th>
+            </tr>
+        </thead><tbody>
+            <tr>
+                <td>09:00 - 10:00</td><td>Mathematics</td><td>Physics</td><td>English</td>
+            </tr>
+            <tr>
+                <td>10:00 - 11:00</td><td rowspan="2">Computer Lab</td><td>Chemistry</td><td>History</td>
+            </tr>
+            <tr>
+                <td>11:00 - 12:00</td><td>Biology</td><td>Art</td>
+            </tr>
+            <tr>
+                <td>12:00 - 01:00</td>
+                <td colspan="3">Lunch Break</td>
+            </tr>
+            <tr>
+                <td>01:00 - 02:00</td><td>Geography</td><td>Mathematics</td><td>Physics</td>
+            </tr>
+        </tbody></table>
+</body>
+</html>

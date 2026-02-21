@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Task 4: Simple Image Map</title>
+</head>
+<body>
+    <h1>Lab Task 4: Scenery Map</h1>
+    <p>Click on the Dog, the Cars, or the Grass to learn more!</p>
+    <img src="dog.jpg" alt="Pomeranian running on grass" usemap="#scenemap" width="600">
+    <map name="scenemap">
+        <area shape="rect" coords="180,10,530,130" 
+        alt="Cars" href="https://en.wikipedia.org/wiki/Car">       
+        <area shape="rect" coords="0,300,600,400"
+        alt="Grass" href="https://en.wikipedia.org/wiki/Grass">       
+        <area shape="poly" coords="180,320,250,180,380,180,450,250,420,350,250,380" 
+        alt="Dog" href="https://en.wikipedia.org/wiki/Pomeranian_dog">
+    </map>
+    <p><i>Hover your mouse over the image (car,dog, grass) to find the clickable areas.</i></p>
+
+</body>
+</html>

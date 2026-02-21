@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Task 3: Local Image Gallery</title>
+    <style>
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        figure {
+            border: 1px solid #ddd;
+            margin: 0;
+            padding: 10px;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover; 
+        }
+        figcaption {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Nepal & Nature Gallery</h1>
+    <p>A collection of local landmarks and animals using <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code>.</p>
+
+    <div class="gallery">
+        
+        <figure>Butwal
+            <img src="butwal.jpg" alt="A scenic view of Butwal city and its surrounding landscape.">
+            <figcaption>The City of Butwal</figcaption>
+        </figure>
+
+        <figure>Pokhara
+            <img src="pokhera.jpg" alt="The beautiful lake and mountain range of Pokhara.">
+            <figcaption>Peaceful Pokhara</figcaption>
+        </figure>
+
+        <figure>Muktinath
+            <img src="temple.jpg" alt="An ornate traditional temple with intricate architectural details.">
+            <figcaption>Sacred Temple Architecture</figcaption>
+        </figure>
+
+        <figure>My College
+            <img src="college.jpg" alt="A view of the college campus building.">
+            <figcaption>Our College Campus</figcaption>
+        </figure>
+
+        <figure>Cat
+            <img src="cat.jpg" alt="A close-up photo of a domestic cat.">
+            <figcaption>Whiskered Friend</figcaption>
+        </figure>
+
+        <figure>Dog
+            <img src="dog.jpg" alt="A friendly dog posing for the camera.">
+            <figcaption>Loyal Companion</figcaption>
+        </figure>
+
+        </div>
+
+</body>
+</html>

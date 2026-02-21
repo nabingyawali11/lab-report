@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 8: CSS Specificity Battles</title>
+    
+    <link rel="stylesheet" href="style8.css">
+
+    <style>
+        /* Embedded CSS */
+        .battle {
+            color: blue;
+            border-width: 5px;
+        }
+    </style>
+</head>
+<body>
+<!-- Inline CSS  -->
+    <h1>CSS Battle: Who Wins?</h1>
+
+    <div class="battle" style="color: purple;">
+        <b>1. External vs Inline:</b> <br>
+        Winner: <mark>Inline (Purple)</mark>. 
+        Inline is physically closer to the text than an external file.
+    </div>
+
+    <div class="battle">
+        <b>2. External vs Embedded:</b> <br>
+        Winner: <mark>Embedded (Blue)</mark>. 
+        Since the &lt;style&gt; tag comes after the &lt;link&gt; tag in the head, it wins.
+    </div>
+
+    <div id="demo" class="battle" style="color: orange;">
+        <b>3. Embedded vs Inline:</b> <br>
+        Winner: <mark>Inline (Orange)</mark>. 
+        Even if the head section has a style, the tag's own style attribute is stronger.
+    </div>
+
+    <div class="battle" style="color: green; border-color: green;">
+        <b>4. External vs Embedded vs Inline:</b> <br>
+        Winner: <mark>Inline (Green)</mark>. 
+        Inline remains the "heavyweight champion" regardless of how many other styles exist.
+    </div>
+
+    <hr>
+
+</body>
+</html>
